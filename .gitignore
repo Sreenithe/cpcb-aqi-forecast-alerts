@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+~$*
+data/popular_cities_weather.csv

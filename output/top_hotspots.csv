@@ -1,0 +1,21 @@
+state,city,station,latitude,longitude,avg_pm25,max_pm25,readings
+Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",17.744546,83.300458,143.0,234.0,1
+Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",17.696098,83.27331,135.0,193.0,1
+Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",16.9872867,81.7363176,107.0,223.0,1
+Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",16.316553,80.413302,88.0,193.0,1
+Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",16.509717,80.612222,82.0,233.0,1
+Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",16.962488,82.229513,81.0,303.0,1
+Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",18.292191,83.897173,78.0,109.0,1
+Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",16.186555,81.13219,77.0,93.0,1
+Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",14.675886,77.593027,75.0,105.0,1
+Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",16.554731,80.64911,72.0,80.0,1
+Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",16.711754,81.092095,72.0,89.0,1
+Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",16.536107,80.594233,70.0,81.0,1
+Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",13.20488,79.097889,68.0,157.0,1
+Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",15.83411,78.028546,59.0,77.0,1
+Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",16.5150833,80.5181667,58.0,90.0,1
+Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",15.499868,80.046599,56.0,295.0,1
+Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",14.438164,79.966814,55.0,58.0,1
+Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",14.465052,78.824187,55.0,58.0,1
+Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",13.67,79.35,54.0,76.0,1
+Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",13.615387,79.40923,32.0,35.0,1

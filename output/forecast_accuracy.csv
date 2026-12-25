@@ -1,0 +1,8 @@
+city,MAE,Naive_MAE,Beats_Naive,RMSE
+Delhi,35.8,36.43,Yes,51.47
+Mumbai,69.33,18.0,No,69.6
+Bengaluru,16.03,4.14,No,16.33
+Chennai,22.84,18.43,No,27.25
+Kolkata,45.72,49.43,Yes,53.61
+Visakhapatnam,67.43,18.14,No,70.92
+Vijayawada,11.38,24.29,Yes,13.67
