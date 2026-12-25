@@ -102,26 +102,21 @@ Prophet outperformed the 7-day Naive persistence baseline in **3 of 7 cities**, 
 ### Page 1 — Hotspots (AP Monitoring Stations)
 *KPI cards (20 PM2.5 stations, Visakhapatnam peak 143, 3 stations > 100), CPCB category-colored bubble map, and Top 10 PM2.5 station bar chart with a dashed red Satisfactory Limit (100) reference line.*
 
-![Page 1 - Hotspots](images/page1_hotspots.png)
 
 ### Page 2 — Pollutants Heatmap & Advisories
 *City × Pollutant sub-index heatmap matrix replacing cluttered grouped bars, dropdown slicers, and station-level CPCB 6-tier advisories.*
 
-![Page 2 - Pollutants](images/page2_pollutants.png)
 
 ### Page 3 — 7-Day Forecast & Health-Risk Alerts
 *Dynamic color-coded DAX alert banner, 7-day Prophet forecast with upper/lower confidence bounds, 5-column Prophet vs. Naive validation table, and 3/7 win-rate takeaway.*
 
 **Delhi (Very Poor >300 — Red School Advisory, White Text):**
-![Page 3 - Forecast Delhi](images/page3_forecast_delhi.png)
 
 **Visakhapatnam (Moderate 101–200 — Yellow Advisory, Black Text):**
-![Page 3 - Forecast Visakhapatnam](images/page3_forecast_vizag.png)
 
 ### Page 4 — Executive Insights & Methodology
 *Policy recommendations targeted at APPCB and District Education Officers alongside transparent data and methodology documentation.*
 
-![Page 4 - Executive Insights](images/page4_insights.png)
 
 ---
 
